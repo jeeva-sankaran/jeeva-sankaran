@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="278" viewBox="0 0 840 278" role="img" aria-labelledby="title">
+<title id="title">Experience</title>
+<style>
+text{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.mono{font-family:ui-monospace,"Cascadia Mono","Segoe UI Mono",Consolas,monospace}
+.build{animation:build 720ms cubic-bezier(.2,.75,.25,1) var(--delay,0ms) both}
+@keyframes build{0%{opacity:.76;transform:translateY(2px)}100%{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.build{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="277" rx="16" fill="#F2FAFA" stroke="#B7D1D4"/><text x="32" y="53" font-size="30" fill="#10272E" font-weight="700">Experience</text><text x="806" y="52" font-size="16" fill="#075E60" class="mono" text-anchor="end">git log --graph</text><path d="M43 103V247" stroke="#71B9B5" stroke-width="2" class="build"/><g class="build" style="--delay:165ms"><rect x="37" y="100" width="13" height="13" rx="2" fill="#075E60" /><text x="69" y="113" font-size="21" fill="#10272E" font-weight="650">IIT Bombay</text><text x="416" y="113" font-size="19" fill="#40636A" >Research assistant</text></g><g class="build" style="--delay:220ms"><rect x="37" y="146" width="13" height="13" rx="2" fill="#71B9B5" /><text x="69" y="159" font-size="21" fill="#10272E" font-weight="650">University of Tennessee</text><text x="416" y="159" font-size="19" fill="#40636A" >Research intern</text></g><g class="build" style="--delay:275ms"><rect x="37" y="192" width="13" height="13" rx="2" fill="#71B9B5" /><text x="69" y="205" font-size="21" fill="#10272E" font-weight="650">TechShiksha</text><text x="416" y="205" font-size="19" fill="#40636A" >XR instructor</text></g><g class="build" style="--delay:330ms"><rect x="37" y="238" width="13" height="13" rx="2" fill="#71B9B5" /><text x="69" y="251" font-size="21" fill="#10272E" font-weight="650">Independent</text><text x="416" y="251" font-size="19" fill="#40636A" >Freelance XR developer</text></g>
+</svg>

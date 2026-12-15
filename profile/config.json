@@ -1,0 +1,34 @@
+{
+  "username": "jeeva-sankaran",
+  "name": "Jeevanantham Sankaran",
+  "pixelName": "JEEVA",
+  "role": "XR researcher and Unreal Engine developer",
+  "roleMobile": ["XR researcher", "Unreal Engine developer"],
+  "location": "Tamil Nadu, India",
+  "intro": "I build VR simulations and digital twins with Unreal Engine 5 and OpenXR. My work spans industrial training, emergency response, and human–computer interaction.",
+  "focus": "I’m currently working on industrial VR simulations, digital twins, and tools for Unreal Engine.",
+  "experience": [
+    { "place": "IIT Bombay", "role": "Research assistant" },
+    { "place": "University of Tennessee", "role": "Research intern" },
+    { "place": "TechShiksha", "role": "XR instructor" },
+    { "place": "Independent", "role": "Freelance XR developer" }
+  ],
+  "stack": [
+    { "label": "XR and real-time 3D", "tools": ["Unreal Engine 5", "OpenXR", "Blueprints", "Niagara", "Blender"] },
+    { "label": "Programming and vision", "tools": ["C++", "C", "Python", "OpenCV"] },
+    { "label": "Production tools", "tools": ["Git", "Perforce", "AutoCAD", "Power BI"] }
+  ],
+  "projects": [
+    { "name": "NSK Digital Twin", "summary": "An industrial facility recreated in Unreal Engine 5 for real-time visualization, VR training, and asset interaction." },
+    { "name": "Emergency Evacuation Simulations", "summary": "An evacuation simulator that combines camera tracking, threat locations, and A* routing to update escape routes." },
+    { "name": "Maharashtra Truck Simulation", "summary": "An interactive simulation of heavy-truck handling, road conditions, and safety scenarios." },
+    { "name": "Dental VR", "summary": "A procedural training simulation built from patient CT scans, with spatial tool constraints and performance assessment." }
+  ],
+  "links": {
+    "portfolio": "https://jeeva-portfolio-seven.vercel.app/",
+    "work": "https://jeeva-portfolio-seven.vercel.app/#work",
+    "source": "https://github.com/jeeva-sankaran/Professional-Portfolio",
+    "linkedin": "https://www.linkedin.com/in/jeevananthamsankaran/",
+    "email": "mailto:jeevaofficial1407@gmail.com"
+  }
+}
