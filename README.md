@@ -31,16 +31,16 @@ I’m currently working on industrial VR simulations, digital twins, and tools f
 
 ## GitHub activity
 
-<picture><source media="(max-width: 550px) and (prefers-color-scheme: dark)" srcset="profile/cards/calendar-mobile-dark.svg"><source media="(max-width: 550px)" srcset="profile/cards/calendar-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/calendar-dark.svg"><img width="100%" alt="GitHub activity in the past year. 11 contributions. Current streak: 1 day. Longest streak: 1 day." src="profile/cards/calendar-light.svg"></picture>
+<picture><source media="(max-width: 550px) and (prefers-color-scheme: dark)" srcset="profile/cards/calendar-mobile-dark.svg"><source media="(max-width: 550px)" srcset="profile/cards/calendar-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/calendar-dark.svg"><img width="100%" alt="GitHub activity in the past year. 12 contributions. Current streak: 1 day. Longest streak: 1 day." src="profile/cards/calendar-light.svg"></picture>
 
-<picture><source media="(max-width: 550px) and (prefers-color-scheme: dark)" srcset="profile/cards/activity-details-mobile-dark.svg"><source media="(max-width: 550px)" srcset="profile/cards/activity-details-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-details-dark.svg"><img width="100%" alt="7 indexed public commits, 0 public pull requests, and 0 public issues in the past year. 0 stars and 3 public non-fork repositories. TypeScript 52%, HTML 29%, CSS 19%, JavaScript less than 1%." src="profile/cards/activity-details-light.svg"></picture>
+<picture><source media="(max-width: 550px) and (prefers-color-scheme: dark)" srcset="profile/cards/activity-details-mobile-dark.svg"><source media="(max-width: 550px)" srcset="profile/cards/activity-details-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/activity-details-dark.svg"><img width="100%" alt="8 indexed public commits, 0 public pull requests, and 0 public issues in the past year. 0 stars and 3 public non-fork repositories. TypeScript 44%, HTML 24%, CSS 17%, JavaScript 15%." src="profile/cards/activity-details-light.svg"></picture>
 
 <details>
 <summary>Activity and language data as text</summary>
 
-- GitHub activity in the past year. 11 contributions. Current streak: 1 day. Longest streak: 1 day.
-- 7 indexed public commits, 0 public pull requests, and 0 public issues in the past year. 0 stars and 3 public non-fork repositories.
-- Public repository languages by bytes: TypeScript 52%, HTML 29%, CSS 19%, JavaScript less than 1%.
+- GitHub activity in the past year. 12 contributions. Current streak: 1 day. Longest streak: 1 day.
+- 8 indexed public commits, 0 public pull requests, and 0 public issues in the past year. 0 stars and 3 public non-fork repositories.
+- Public repository languages by bytes: TypeScript 44%, HTML 24%, CSS 17%, JavaScript 15%.
 
 </details>
 
